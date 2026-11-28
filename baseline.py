@@ -18,30 +18,30 @@ R = []
 # My intial thoughts reading throughout the problem, the initial restriction is a subset optimization/combinatrics search
 # and the second restriction is a optimization problem. 
 
-print("Please enter Orange tree positions: ")
+print("Please enter orange tree positions: ")
 orange_inp = input().split()
 for i in orange_inp:
     O.append(int(i))
 
 if len(O) == 0:
     orange_tree_check = False
-    assert orange_tree_check, "Trivial solution: No sprinklers turned on"
+    assert orange_tree_check, "Trivial solution: no sprinklers turned on"
 
-print("Please enter Cactus tree positions: ")
+print("Please enter cactus tree positions: ")
 cactus_inp = input().split()
 for i in cactus_inp:
     C.append(int(i))
 
-print("Please enter Sprinkler positions: ")
+print("Please enter sprinkler positions: ")
 sprinkler_inp = input().split()
 for i in sprinkler_inp:
     S.append(int(i))
 
 if len(S) == 0:
     orange_tree_check = False
-    assert orange_tree_check, "Must have at least 1 Sprinkler"
+    assert orange_tree_check, "Must have at least 1 sprinkler"
 
-print("Please enter Sprinkler radius: ")
+print("Please enter sprinkler radius: ")
 radius_inp = input().split()
 for i in radius_inp:
     R.append(int(i))
@@ -72,7 +72,7 @@ for i in range(0, len(S)):
 
 orange_tree_check = all(any(start <= tree <= end for start, end in Intervals) for tree in O)
 
-assert orange_tree_check, "No solution, Impossible to water all Orange trees"
+assert orange_tree_check, "No solution, impossible to water all orange trees"
 
 
 # Part 2, Minimize the number of cacti watered
